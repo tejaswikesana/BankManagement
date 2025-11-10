@@ -1,7 +1,7 @@
 <h1 align="center">🏦 Bank Management System</h1>
 <p align="center">
   <b>Java Swing GUI + Oracle Database | Complete Desktop Banking Application</b><br>
-  Developed by <b>Murala Leela Kartheek</b>
+  Developed by <b>naga Tejaswi Kesana</b>
 </p>
 
 <p align="center">
@@ -191,7 +191,7 @@ You are free to modify and reuse it with proper credit.
 
 ---
 
-<p align="center">Made with ❤️ by <b>Murala Leela Kartheek</b></p>
+<p align="center">Made by <b>Naga Tejaswi</b></p>
 
 
 
